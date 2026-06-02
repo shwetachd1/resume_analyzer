@@ -1,0 +1,3 @@
+Hiring a Cloud Engineer with expertise in AWS, Kubernetes, and Docker.
+Experience with CI/CD pipelines and Terraform required.
+Knowledge of Linux and scripting languages like Python preferred.

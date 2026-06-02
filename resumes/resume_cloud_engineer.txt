@@ -1,0 +1,4 @@
+Cloud Engineer with experience in AWS, Docker, and Kubernetes.
+Worked on deploying scalable applications and CI/CD pipelines.
+Knowledge of Linux, Terraform, and Python scripting.
+Strong analytical and problem-solving abilities.

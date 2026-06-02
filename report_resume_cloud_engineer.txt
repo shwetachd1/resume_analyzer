@@ -1,0 +1,48 @@
+===== RESUME ANALYSIS REPORT =====
+
+ Resume Analyzed: resume_cloud_engineer.txt
+==================================================
+
+🏆 BEST JOB RECOMMENDATION
+job_cloud_engineer.txt (100.0% match)
+--------------------------------------------------
+
+ CAREER ADVICE
+
+ Career Direction: Job Cloud Engineer
+
+ Your Strengths: Linux, Terraform, Python
+
+ You are job-ready for this role. Start applying confidently.
+--------------------------------------------------
+
+🔍 DETAILED MATCH RESULTS
+
+ job_cloud_engineer.txt
+Match Score: 100.0%
+Matched Skills: ['Linux', 'Terraform', 'Python', 'Docker', 'AWS', 'Kubernetes']
+Missing Skills: []
+Top Skills to Learn: []
+Recommendation: Strong match – candidate is well aligned with the job requirements.
+--------------------------------------------------
+ job_backend_dev.txt
+Match Score: 28.57%
+Matched Skills: ['Python', 'Docker']
+Missing Skills: ['Git', 'APIs', 'Debugging', 'Java', 'REST']
+Top Skills to Learn: ['Git', 'APIs', 'Debugging']
+Recommendation: Low match – significant skill gaps found.
+--------------------------------------------------
+ job_data_analyst.txt
+Match Score: 16.67%
+Matched Skills: ['Python']
+Missing Skills: ['Power BI', 'Excel', 'Tableau', 'SQL', 'Machine Learning']
+Top Skills to Learn: ['Power BI', 'Excel', 'Tableau']
+Recommendation: Low match – significant skill gaps found.
+--------------------------------------------------
+ job_analytics_manager.txt
+Match Score: 14.29%
+Matched Skills: ['Python', 'AWS']
+Missing Skills: ['Behavioral Analytics', 'Power BI', 'Product Analytics', 'Leadership', 'ETL', 'Data Pipelines', 'KPIs', 'Strategic Thinking', 'Tableau', 'Stakeholder Management', 'Mentoring', 'SQL']
+Top Skills to Learn: ['Power BI', 'Data Pipelines', 'Tableau']
+Recommendation: Low match – significant skill gaps found.
+--------------------------------------------------

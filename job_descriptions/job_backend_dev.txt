@@ -1,0 +1,3 @@
+Seeking a Backend Developer with experience in Java, Python, and REST APIs.
+Familiarity with Docker, Git, and cloud platforms is a plus.
+Strong understanding of system design and debugging required.

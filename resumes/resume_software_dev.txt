@@ -1,0 +1,4 @@
+Software Developer skilled in Java, Python, and object-oriented programming.
+Experience with REST APIs, Git, and Docker.
+Built web applications using React and Node.js.
+Strong debugging and teamwork skills.

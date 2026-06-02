@@ -1,0 +1,19 @@
+We are seeking an experienced Analytics Manager to lead data-driven decision making and drive business insights.
+
+Responsibilities:
+- Lead a team of data analysts and collaborate with cross-functional stakeholders including product, engineering, and business teams
+- Design and implement analytics frameworks, KPIs, and reporting dashboards
+- Translate complex data into actionable insights for leadership
+- Own end-to-end analytics for product features including user behavior, segmentation, and experimentation
+- Manage data pipelines and ensure data quality and governance
+- Work with SQL, Python, and BI tools like Tableau or Power BI
+- Drive A/B testing and experimentation strategies
+
+Requirements:
+- Strong experience in SQL, Python, and data analysis
+- Expertise in Tableau, Power BI, or similar visualization tools
+- Experience with product analytics and behavioral analytics
+- Strong stakeholder management and communication skills
+- Experience managing teams and mentoring analysts
+- Familiarity with data pipelines, ETL processes, and cloud platforms (AWS preferred)
+- Strong problem-solving and strategic thinking abilities

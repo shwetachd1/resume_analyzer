@@ -1,0 +1,4 @@
+Data Analyst with experience in Python, SQL, and Excel. 
+Worked on data cleaning, visualization using Tableau, and statistical analysis.
+Familiar with Pandas, NumPy, and basic machine learning models.
+Strong problem-solving and communication skills.

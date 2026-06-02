@@ -1,0 +1,46 @@
+===== RESUME ANALYSIS REPORT =====
+
+🏆 BEST JOB RECOMMENDATION
+job_analytics_manager.txt (85.71% match)
+--------------------------------------------------
+
+🎯 CAREER ADVICE
+
+🎯 Career Direction: Job Analytics Manager
+
+💪 Your Strengths: KPIs, Mentoring, Strategic Thinking
+📈 Focus on Learning: AWS, Leadership
+
+🚀 You are job-ready for this role. Start applying confidently.
+--------------------------------------------------
+
+🔍 DETAILED MATCH RESULTS
+
+🔹 job_analytics_manager.txt
+Match Score: 85.71%
+Matched Skills: ['KPIs', 'Mentoring', 'Strategic Thinking', 'Stakeholder Management', 'Python', 'Data Pipelines', 'ETL', 'Tableau', 'SQL', 'Product Analytics', 'Power BI', 'Behavioral Analytics']
+Missing Skills: ['AWS', 'Leadership']
+Top Skills to Learn: ['AWS', 'Leadership']
+Recommendation: Strong match – candidate is well aligned with the job requirements.
+--------------------------------------------------
+🔹 job_data_analyst.txt
+Match Score: 83.33%
+Matched Skills: ['Python', 'Tableau', 'SQL', 'Excel', 'Power BI']
+Missing Skills: ['Machine Learning']
+Top Skills to Learn: ['Machine Learning']
+Recommendation: Strong match – candidate is well aligned with the job requirements.
+--------------------------------------------------
+🔹 job_backend_dev.txt
+Match Score: 28.57%
+Matched Skills: ['Python', 'Git']
+Missing Skills: ['Java', 'Docker', 'APIs', 'REST', 'Debugging']
+Top Skills to Learn: ['Java', 'Docker', 'APIs']
+Recommendation: Low match – significant skill gaps found.
+--------------------------------------------------
+🔹 job_cloud_engineer.txt
+Match Score: 16.67%
+Matched Skills: ['Python']
+Missing Skills: ['Linux', 'Docker', 'AWS', 'Kubernetes', 'Terraform']
+Top Skills to Learn: ['Linux', 'Docker', 'AWS']
+Recommendation: Low match – significant skill gaps found.
+--------------------------------------------------
